@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lista de tarefas acessível</title>
+  </head>
+  <body>
+    <main>
+      <h1>Minhas tarefas</h1>
+      <form id="task-form">
+        <label for="task-title">Nova tarefa</label>
+        <input id="task-title" name="title" required maxlength="120">
+        <button type="submit">Adicionar</button>
+      </form>
+
+      <p id="feedback" aria-live="polite"></p>
+      <ul id="task-list" aria-label="Tarefas"></ul>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -28,3 +28,19 @@ Pasta de estudo organizada por tópico e nível de dificuldade. Cada exercício 
 - `22-promisses/` — Promisses
 - `23-async-e-await/` — Async e await
 - `24-evento-loop/` — evento loop
+
+## Trilha profissional
+
+Depois dos exercícios de fundamentos, siga a trilha abaixo na ordem. Ela foi
+pensada para levar os conceitos deste repositório até projetos que podem entrar
+no portfólio e conversas técnicas.
+
+- [Roadmap e método de estudo](TRILHA-PROFISSIONAL.md)
+- [`25-typescript/`](25-typescript/README.md) — modelagem, tipos avançados e testes
+- [`26-node-puro/`](26-node-puro/README.md) — HTTP, APIs, autenticação e banco de dados
+- [`27-frontend/`](27-frontend/README.md) — Vanilla, React, Next e Vue
+- [`28-projetos-integradores/`](28-projetos-integradores/README.md) — projetos de portfólio full stack
+- [`29-react/`](29-react/README.md) — estado, formulários e componentes
+- [`30-next-js/`](30-next-js/README.md) — renderização, rotas e cache
+- [`31-nest-js/`](31-nest-js/README.md) — módulos, DTOs, guards e testes
+- [`32-banco-de-dados/`](32-banco-de-dados/README.md) — SQL, modelagem e índices
