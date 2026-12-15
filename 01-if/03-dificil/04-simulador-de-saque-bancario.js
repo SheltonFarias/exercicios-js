@@ -13,6 +13,11 @@ const bank = (saque, saldo) => {
   if(saque > saldo){
     console.log("Saldo insuficiente")
   } else if (saque = saldo) {
-    
+    console.log("Saque invalido")
+  } else {
+    console.log("saque aprovado")
   }
 }
+
+
+bank(100, 50)

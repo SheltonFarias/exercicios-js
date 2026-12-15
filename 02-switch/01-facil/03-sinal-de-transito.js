@@ -8,3 +8,18 @@
 */
 
 // Escreva sua solução aqui
+const color = "amarelo"
+
+switch (color) {
+  case "vermelho":
+    console.log("Pare")
+    break;
+  case "amarelo":
+    console.log("Atenção")
+    break;
+  case "Verde":
+    console.log("Siga")
+    break;
+}
+
+

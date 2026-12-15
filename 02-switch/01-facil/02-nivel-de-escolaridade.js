@@ -9,3 +9,18 @@
 */
 
 // Escreva sua solução aqui
+const level = "S"
+
+switch (level) {
+  case "F":
+    console.log("Nivel Fundamental")
+    break;
+  case "M":
+    console.log("Nivel Médio")
+    break;
+  case "S":
+    console.log("Nível Superior")
+    break
+  default:
+    console.log("Desculpa, nivel não encontrado")
+}
