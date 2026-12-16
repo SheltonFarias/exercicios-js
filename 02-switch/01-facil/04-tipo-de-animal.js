@@ -8,3 +8,24 @@
 */
 
 // Escreva sua solução aqui
+const animal = "aranha";
+
+switch (animal) {
+  case "gato":
+    console.log("mamifero");
+    break;
+  case "cachorro":
+    console.log("mamifero");
+    break;
+  case "peixe":
+    console.log("Cordados ");
+    break;
+  case "largato":
+    console.log("réptil");
+    break;
+  case "aranha":
+    console.log("aracnídeo");
+    break;
+  default:
+    console.log("Animal não identificado");
+}
